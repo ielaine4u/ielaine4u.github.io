@@ -1,0 +1,49 @@
+body{
+    font-family: Lexend;
+    margin-left: 20px;
+    font-weight: normal;
+    font-size: 15px;
+}
+
+.navbar{
+    background-color: brown;
+    overflow: hidden;
+    top: 0;
+    position: sticky;
+    border-radius: 10px;
+    display: flex;
+    justify-content: : center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.navbar a{
+    color:bisque;
+    text-align: left;
+    padding: 14px 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.navbar a:hover{
+    background-color:bisque;
+    color: brown;
+    text-decoration: underline;
+
+}
+
+table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 10px 15px;
+table, th{
+    background-color:darkgreen;
+    color:bisque;  
+}}
+
+.table-continent{
+    display: flex;
+    height: 10vh;
+    justify-content: center;
+    align-items: start;
+}
